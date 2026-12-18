@@ -3,7 +3,7 @@
 ## About me:
 - I live in Brazil and I'm 22 years old.
 - I'm studying Computer Science at Universidade Federal de Juiz de Fora.
-- Software developer 🖤 
+- Software developer 
 
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/sccp_jv)
 [![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joão-victor-ribeiro-5445892ab/)
